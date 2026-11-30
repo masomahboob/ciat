@@ -1,0 +1,105 @@
+<!-- @page {"title": "Admissions · CIAT", "description": "Admission to CIAT is selective and based on merit. See who can apply, how selection works, and register your interest in the first intake.", "section": "admissions"} -->
+    <section class="wrap page-top" aria-labelledby="page-title">
+      <div class="school-hero">
+        <div>
+          <h1 id="page-title" class="h1 max-w-[10ch]" data-split>Earn your place.</h1>
+          <p class="lead text-ink-2 mt-6 max-w-[32ch]" data-fade>Admission is selective and based on merit. Here is how it works.</p>
+          <div class="mt-10 flex flex-wrap gap-3" data-fade>
+            <a class="btn btn-primary" href="#register" data-magnetic>Register interest</a>
+            <a class="btn btn-ghost" href="#faq">Common questions</a>
+          </div>
+        </div>
+        <div class="sh-media" data-parallax-wrap><!-- @gen img {"key": "lab", "cls": "media-fill", "eager": true} --></div>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="who-title">
+      <h2 id="who-title" class="h2 max-w-[16ch]" data-words>Who we look for.</h2>
+      <div class="split-2 mt-12 lg:mt-16" data-stagger>
+        <div class="nest"><div class="nest-inner h-full"><span class="icon-tile"><!-- @icon student:duotone --></span><h3 class="h3 mt-10">University graduates</h3><p class="text-ink-2 mt-3 max-w-[44ch]">You studied computer science, engineering, business, IT or a related field, and you want skills employers hire for.</p></div></div>
+        <div class="nest"><div class="nest-inner h-full"><span class="icon-tile"><!-- @icon briefcase:duotone --></span><h3 class="h3 mt-10">Working professionals</h3><p class="text-ink-2 mt-3 max-w-[44ch]">You already work in technology and want to move up, or into a new field.</p></div></div>
+      </div>
+      <p class="caption mt-5">All teaching is in English, so you will need a good working level.</p>
+    </section>
+
+    <section class="wrap section pt-0" aria-labelledby="steps-title">
+      <h2 id="steps-title" class="h2 max-w-[16ch]" data-words>Four steps to a seat.</h2>
+      <ol class="stepper mt-12 lg:mt-16" data-stagger>
+        <li class="step"><span class="step-n">01</span><div><h3 class="h4">Register interest</h3><p class="text-ink-2 mt-2">Join the list for the first intake.</p></div></li>
+        <li class="step"><span class="step-n">02</span><div><h3 class="h4">Apply</h3><p class="text-ink-2 mt-2">Your studies, your experience and a short statement.</p></div></li>
+        <li class="step"><span class="step-n">03</span><div><h3 class="h4">Assessment</h3><p class="text-ink-2 mt-2">A technical aptitude test and an English check.</p></div></li>
+        <li class="step"><span class="step-n">04</span><div><h3 class="h4">Interview and offer</h3><p class="text-ink-2 mt-2">A conversation with faculty. Places are offered in merit order.</p></div></li>
+      </ol>
+      <p class="caption mt-5">The process may change before applications open.</p>
+    </section>
+
+    <section class="panel-dark section-tight" id="register" aria-labelledby="register-title">
+      <div class="wrap">
+        <div class="roles-layout">
+          <div>
+            <h2 id="register-title" class="h2 text-white max-w-[12ch]" data-words>Register your interest.</h2>
+            <p class="text-on-dark-2 mt-5 max-w-[36ch] text-lg">One short form. We write to you when applications open, with dates and the full program guide.</p>
+          </div>
+          <!-- Set data-endpoint to the form service URL before launch. Without it, the form only shows a notice. -->
+          <form class="form-card grid gap-7" data-form data-required="name,email,background" data-groups="interest" data-endpoint="" data-success="Thank you. We will write when applications open." novalidate>
+            <div class="grid gap-6 sm:grid-cols-2">
+              <div class="field">
+                <label class="field-label" for="f-name">Full name</label>
+                <input class="input" id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+                <p class="field-error" id="e-name" data-error-for="name" data-message="Enter your full name." hidden></p>
+              </div>
+              <div class="field">
+                <label class="field-label" for="f-email">Email</label>
+                <input class="input" id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+                <p class="field-error" id="e-email" data-error-for="email" data-message="Enter an email address, like name@example.com." hidden></p>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field-label" for="f-background">Your background</label>
+              <div class="select-wrap">
+                <select class="input" id="f-background" name="background" required aria-describedby="e-background">
+                  <option value="" selected disabled>Choose one</option>
+                  <option value="graduate">University graduate</option>
+                  <option value="student">Final-year university student</option>
+                  <option value="professional">Working professional</option>
+                  <option value="other">Other</option>
+                </select>
+                <!-- @icon caret-down:bold -->
+              </div>
+              <p class="field-error" id="e-background" data-error-for="background" data-message="Choose the option closest to you." hidden></p>
+            </div>
+            <fieldset class="field" aria-describedby="e-interest">
+              <legend class="field-label mb-1">Which schools interest you?</legend>
+              <div class="flex flex-wrap gap-2">
+                <label class="choice"><input type="checkbox" name="interest" value="cybersecurity"><span class="tick"><!-- @icon check:bold --></span>Cybersecurity</label>
+                <label class="choice"><input type="checkbox" name="interest" value="ai-data-science"><span class="tick"><!-- @icon check:bold --></span>AI &amp; Data Science</label>
+                <label class="choice"><input type="checkbox" name="interest" value="software-engineering"><span class="tick"><!-- @icon check:bold --></span>Software Engineering</label>
+                <label class="choice"><input type="checkbox" name="interest" value="cloud-computing"><span class="tick"><!-- @icon check:bold --></span>Cloud Computing</label>
+                <label class="choice"><input type="checkbox" name="interest" value="digital-business"><span class="tick"><!-- @icon check:bold --></span>Digital Business</label>
+                <label class="choice"><input type="checkbox" name="interest" value="it-infrastructure"><span class="tick"><!-- @icon check:bold --></span>IT Infrastructure</label>
+              </div>
+              <p class="field-error mt-1" id="e-interest" data-error-for="interest" data-message="Choose at least one school." hidden></p>
+            </fieldset>
+            <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+              <p class="caption max-w-[34ch]">We only use these details to contact you about admissions.</p>
+              <button class="btn btn-primary" type="submit">Register interest <!-- @icon arrow-right:bold --></button>
+            </div>
+            <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section pb-[clamp(96px,12vw,184px)]" id="faq" aria-labelledby="faq-title">
+      <div class="roles-layout">
+        <h2 id="faq-title" class="h2 max-w-[10ch]" data-words>Common questions.</h2>
+        <div class="faq" data-fade>
+          <details><summary>How much will it cost?<span class="plus"><!-- @icon plus:bold --></span></summary><div class="answer">Tuition will be published with the application. Our aim is premium quality at a price students in Afghanistan can afford.</div></details>
+          <details><summary>Is the qualification recognized?<span class="plus"><!-- @icon plus:bold --></span></summary><div class="answer">CIAT will issue a Canadian qualification, subject to regulatory approval. You will also prepare for recognized professional certifications during the program.</div></details>
+          <details><summary>When do classes start?<span class="plus"><!-- @icon plus:bold --></span></summary><div class="answer">Dates will be announced when applications open. Register your interest and you will hear first.</div></details>
+          <details><summary>Do I need a degree?<span class="plus"><!-- @icon plus:bold --></span></summary><div class="answer">Our diplomas are designed for university graduates and working professionals. Final-year students can register interest now.</div></details>
+          <details><summary>Will I get a job?<span class="plus"><!-- @icon plus:bold --></span></summary><div class="answer">Every graduate gets career support, and the top ten in each cohort meet our employer partners. We cannot promise a job, and we will not pretend to.</div></details>
+        </div>
+      </div>
+    </section>
+

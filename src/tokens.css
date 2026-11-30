@@ -1,0 +1,143 @@
+/* CIAT design tokens. The only place raw color values live.
+   Palette: dark blue and royal blue lead, gold is the single warm accent, cool greys hold the page.
+   Signature: the royal gradient (--grad-royal), used for primary actions and card hover fills. */
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("../fonts/bricolage.woff2") format("woff2-variations");
+  font-weight: 200 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("../fonts/instrument-sans.woff2") format("woff2-variations");
+  font-weight: 400 700;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Mono";
+  src: url("../fonts/GeistMono-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  /* Palette */
+  --c-midnight: #050d29;
+  --c-darkblue: #0a1b4d;
+  --c-darkblue-2: #0f2561;
+  --c-royal-hi: #2a4fe2;
+  --c-royal: #2445d6;
+  --c-royal-lo: #1a33a8;
+  --c-royal-soft: #9db0ff;
+  --c-ice: #e8edff;
+  --c-gold: #f5b83d;
+  --c-gold-ink: #241a00;
+  --c-paper: #fdfdff;
+  --c-mist: #f1f3f8;
+  --c-cloud: #e9ecf3;
+  --c-line: #e0e4ee;
+  --c-ink: #0a1533;
+  --c-ink-2: #4a5571;
+  --c-muted: #7d869d;
+
+  /* Roles */
+  --bg: var(--c-mist);
+  --surface: var(--c-paper);
+  --surface-2: var(--c-mist);      /* the nested inner panel inside cards */
+  --line: var(--c-line);
+  --ink: var(--c-ink);
+  --ink-2: var(--c-ink-2);
+  --muted: var(--c-muted);         /* 24px+ text only */
+  --accent: var(--c-royal);
+  --accent-text: var(--c-royal);
+  --on-accent: #ffffff;
+  --gold: var(--c-gold);
+  --focus: var(--c-royal);
+  --dark: var(--c-darkblue);
+  --on-dark: #f3f6ff;
+  --on-dark-2: #aebbe2;
+  --dark-line: rgb(255 255 255 / 0.12);
+
+  /* Gradients */
+  --grad-royal: linear-gradient(150deg, var(--c-royal-hi) 0%, var(--c-royal) 45%, var(--c-royal-lo) 100%);
+  --grad-deep: linear-gradient(150deg, #1a3192 0%, #0f236a 50%, #08184a 100%);   /* card hover: the royal card deepens */
+  --c-btn: #2747e0;          /* solid primary button */
+  --c-btn-hover: #1d3ac4;
+  --c-btn-dark: #0a1b4d;     /* solid secondary button on light */
+  --c-btn-dark-hover: #142a6e;
+  --shadow-btn: 0 1px 3px rgb(10 21 51 / 0.1), 0 1px 2px -1px rgb(10 21 51 / 0.1);
+  --grad-dark:
+    radial-gradient(60% 70% at 100% 0%, rgb(42 79 226 / 0.45), transparent 62%),
+    radial-gradient(55% 60% at 0% 100%, rgb(26 51 168 / 0.40), transparent 65%),
+    var(--c-darkblue);
+  --grad-dark-deep:
+    radial-gradient(50% 60% at 85% 10%, rgb(42 79 226 / 0.35), transparent 65%),
+    var(--c-midnight);
+
+  /* Type */
+  --font-display: "Bricolage Grotesque", "Instrument Sans", system-ui, sans-serif;
+  --font-sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  /* Layout */
+  --gutter: clamp(20px, 4vw, 56px);
+  --max: 1360px;
+  --header-h: 76px;
+
+  /* Shape, one rule:
+     panels 32, media 24, cards 20, inner panels and inputs 14, buttons 10, tags and chips pill. */
+  --r-panel: 32px;
+  --r-media: 24px;
+  --r-card: 20px;
+  --r-inner: 14px;
+  --r-btn: 12px;
+  --r-pill: 999px;
+
+  /* Depth: tinted, soft, used only for floating layers and hover lift */
+  --shadow-float: 0 1px 2px rgb(10 21 51 / 0.05), 0 12px 32px -12px rgb(10 21 51 / 0.18);
+  --shadow-lift: 0 2px 6px rgb(10 21 51 / 0.06), 0 28px 60px -24px rgb(26 51 168 / 0.45);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #040b22;
+    --surface: #0a1538;
+    --surface-2: #0f1c47;
+    --line: #1c2a58;
+    --ink: #eef1fb;
+    --ink-2: #a9b3cc;
+    --muted: #6f7a99;
+    --accent-text: var(--c-royal-soft);
+    --focus: var(--c-royal-soft);
+    --dark: #0b1d55;
+    --shadow-float: 0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px -12px rgb(0 0 0 / 0.6);
+    --shadow-lift: 0 2px 6px rgb(0 0 0 / 0.4), 0 28px 60px -24px rgb(42 79 226 / 0.5);
+    --grad-dark:
+      radial-gradient(60% 70% at 100% 0%, rgb(42 79 226 / 0.45), transparent 62%),
+      radial-gradient(55% 60% at 0% 100%, rgb(26 51 168 / 0.40), transparent 65%),
+      #0b1d55;
+  }
+}
+
+html { -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,41 @@
+<header class="site-header" data-header>
+    <div class="wrap header-row">
+      <a class="logo" href="/" aria-label="CIAT, Canadian Institute of Applied Technology, home">
+        <!-- @include logo -->
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <div class="nav-pill">
+          <div class="relative" data-mega>
+            <button class="nav-a" type="button" aria-expanded="false" aria-controls="mega-schools" data-nav="schools">Schools <!-- @icon caret-down:bold --></button>
+            <div class="mega" id="mega-schools">
+              <!-- @gen school-menu -->
+            </div>
+          </div>
+          <a class="nav-a" href="/admissions/" data-nav="admissions">Admissions</a>
+          <a class="nav-a" href="/outcomes/" data-nav="outcomes">Outcomes</a>
+          <a class="nav-a" href="/about/" data-nav="about">About</a>
+        </div>
+        <a class="btn btn-primary btn-sm" href="/admissions/#register" data-magnetic>Register interest</a>
+      </nav>
+
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Open menu" data-sheet-open><!-- @icon list:bold --></button>
+    </div>
+  </header>
+
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu" data-sheet inert>
+    <div class="sheet-top">
+      <a class="logo logo-light" href="/" aria-label="CIAT home"><!-- @include logo --></a>
+      <button class="menu-btn" type="button" aria-label="Close menu" data-sheet-close><!-- @icon x:bold --></button>
+    </div>
+    <nav class="mt-8 flex flex-col" aria-label="Mobile">
+      <a class="sheet-link" href="/schools/">Schools <!-- @icon arrow-right:bold --></a>
+      <div class="sheet-sub">
+        <a href="/schools/cybersecurity/">Cybersecurity</a><a href="/schools/ai-data-science/">AI &amp; Data</a><a href="/schools/software-engineering/">Software</a><a href="/schools/cloud-computing/">Cloud</a><a href="/schools/digital-business/">Digital Business</a><a href="/schools/it-infrastructure/">IT Infrastructure</a>
+      </div>
+      <a class="sheet-link" href="/admissions/">Admissions <!-- @icon arrow-right:bold --></a>
+      <a class="sheet-link" href="/outcomes/">Outcomes <!-- @icon arrow-right:bold --></a>
+      <a class="sheet-link" href="/about/">About <!-- @icon arrow-right:bold --></a>
+    </nav>
+    <a class="btn btn-primary mt-auto w-full" href="/admissions/#register">Register interest</a>
+  </div>

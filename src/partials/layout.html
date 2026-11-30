@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <!-- MVP build: placeholder photography, partners and regulatory status. Keep noindex until launch. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0a1b4d">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:image" content="/assets/media/intro-1800.webp">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script>
+    document.documentElement.classList.add("js");
+    // Safety net: if the motion scripts fail, show everything after a moment.
+    setTimeout(function () { if (!window.__motionReady) document.documentElement.classList.add("reveal-all"); }, 2500);
+  </script>
+  <script src="/assets/js/vendor/gsap.min.js" defer></script>
+  <script src="/assets/js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="/assets/js/vendor/SplitText.min.js" defer></script>
+  <script src="/assets/js/vendor/lenis.min.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body data-section="{{section}}" class="{{bodyClass}}">
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- @include header -->
+  <main id="main">
+{{content}}
+  </main>
+  <!-- @include footer -->
+</body>
+</html>

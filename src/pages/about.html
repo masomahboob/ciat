@@ -1,0 +1,114 @@
+<!-- @page {"title": "About · CIAT", "description": "CIAT is a proposed independent Canadian institute of applied technology, with its first teaching campus in Kabul.", "section": "about", "closingTitle": "Help us build it.", "closingText": "Students: register your interest. Employers and investors: use the form above."} -->
+    <!-- @include photo-hero {"photo": "kabul", "photoPos": "pos-kabul", "heroTitle": "A Canadian institute, built for the next generation.", "heroSub": "We close the gap between a university degree and a technology career, to an international standard and at a fair price."} -->
+
+    <!-- Mission -->
+    <section class="wrap section" aria-labelledby="mission-title">
+      <h2 id="mission-title" class="statement" data-scrub-words>Our mission is simple. Turn academic knowledge into practical skill, and practical skill into careers.</h2>
+      <dl class="aims mt-14 lg:mt-20" data-stagger>
+        <div class="aim"><dt>Vision</dt><dd>A leading international institute of applied technology.</dd></div>
+        <div class="aim"><dt>Model</dt><dd>Selective entry, live teaching and real projects, priced for the people we serve.</dd></div>
+        <div class="aim"><dt>Ambition</dt><dd>Six schools first. Then new campuses in other underserved markets.</dd></div>
+      </dl>
+    </section>
+
+    <!-- Canada and Kabul: two panels, the one under the pointer opens -->
+    <section class="wrap section pt-0" aria-labelledby="where-title">
+      <h2 id="where-title" class="h2 max-w-[16ch]" data-words>Governed in Canada. Taught in Kabul.</h2>
+      <div class="duo mt-12 lg:mt-16" data-duo>
+        <article class="duo-panel is-open" tabindex="0">
+          <!-- @gen img {"key": "canada", "sizes": "(min-width: 1024px) 60vw, 100vw"} -->
+          <div class="duo-body">
+            <h3 class="duo-title">Canada</h3>
+            <p class="duo-line">Standards, governance and qualifications.</p>
+            <ul class="duo-list"><li>Registration</li><li>Academic governance</li><li>Curriculum</li><li>Quality assurance</li><li>Qualifications</li><li>Partnerships</li></ul>
+          </div>
+        </article>
+        <article class="duo-panel" tabindex="0">
+          <!-- @gen img {"key": "lecture", "sizes": "(min-width: 1024px) 60vw, 100vw"} -->
+          <div class="duo-body">
+            <h3 class="duo-title">Kabul</h3>
+            <p class="duo-line">The campus, the classrooms and the students.</p>
+            <ul class="duo-list"><li>Campus</li><li>Teaching and labs</li><li>Admissions</li><li>Student services</li><li>Local employers</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel-dark section" aria-label="Our goal">
+      <div class="wrap">
+        <p class="quote text-white" data-scrub-words>Our goal is not another training centre. It is an institute whose graduates are valued because they studied here.</p>
+      </div>
+    </section>
+
+    <!-- Values: each row fills with the royal gradient on hover -->
+    <section class="wrap section" aria-labelledby="values-title">
+      <h2 id="values-title" class="h2 max-w-[14ch]" data-words>What we stand for.</h2>
+      <div class="values mt-12 lg:mt-16" data-stagger>
+        <div class="value"><span class="value-word">Rigorous</span><p>Academic standards we would defend in Canada.</p></div>
+        <div class="value"><span class="value-word">Practical</span><p>If employers need it, we teach it with real tools.</p></div>
+        <div class="value"><span class="value-word">Selective</span><p>Small classes, filled by ability, not connections.</p></div>
+        <div class="value"><span class="value-word">Accessible</span><p>Premium quality at a price that is fair.</p></div>
+        <div class="value"><span class="value-word">International</span><p>Built to compete anywhere.</p></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="wrap section pt-0" id="contact" aria-labelledby="contact-title">
+      <div class="contact">
+        <div class="contact-copy">
+          <h2 id="contact-title" class="h2 max-w-[12ch]" data-words>Talk to us.</h2>
+          <p class="lead text-ink-2 mt-6 max-w-[30ch]" data-fade>For employers, investors and educators who want to work with CIAT.</p>
+          <ul class="contact-points mt-10" data-stagger>
+            <li><span class="icon-tile"><!-- @icon briefcase:duotone --></span><span><strong>Employers</strong>Shape the curriculum and meet our top graduates.</span></li>
+            <li><span class="icon-tile"><!-- @icon chart-line-up:duotone --></span><span><strong>Investors</strong>Ask for the business plan and the launch timeline.</span></li>
+            <li><span class="icon-tile"><!-- @icon chalkboard-teacher:duotone --></span><span><strong>Educators</strong>Teach a course or help build a school.</span></li>
+          </ul>
+        </div>
+        <!-- Set data-endpoint to the form service URL before launch. -->
+        <form class="form-card grid gap-7" data-form data-required="name,email,role" data-endpoint="" data-success="Thank you. We will reply soon." novalidate>
+          <div class="grid gap-6 sm:grid-cols-2">
+            <div class="field">
+              <label class="field-label" for="c-name">Full name</label>
+              <input class="input" id="c-name" name="name" type="text" autocomplete="name" required aria-describedby="ce-name">
+              <p class="field-error" id="ce-name" data-error-for="name" data-message="Enter your full name." hidden></p>
+            </div>
+            <div class="field">
+              <label class="field-label" for="c-email">Email</label>
+              <input class="input" id="c-email" name="email" type="email" autocomplete="email" required aria-describedby="ce-email">
+              <p class="field-error" id="ce-email" data-error-for="email" data-message="Enter an email address, like name@example.com." hidden></p>
+            </div>
+          </div>
+          <div class="grid gap-6 sm:grid-cols-2">
+            <div class="field">
+              <label class="field-label" for="c-org">Organization <span class="opt">Optional</span></label>
+              <input class="input" id="c-org" name="organization" type="text" autocomplete="organization">
+            </div>
+            <div class="field">
+              <label class="field-label" for="c-role">I am</label>
+              <div class="select-wrap">
+                <select class="input" id="c-role" name="role" required aria-describedby="ce-role">
+                  <option value="" selected disabled>Choose one</option>
+                  <option value="employer">An employer</option>
+                  <option value="investor">An investor</option>
+                  <option value="educator">An educator</option>
+                  <option value="other">Something else</option>
+                </select>
+                <!-- @icon caret-down:bold -->
+              </div>
+              <p class="field-error" id="ce-role" data-error-for="role" data-message="Choose the option closest to you." hidden></p>
+            </div>
+          </div>
+          <div class="field">
+            <label class="field-label" for="c-message">Message <span class="opt">Optional</span></label>
+            <textarea class="input" id="c-message" name="message" rows="4"></textarea>
+          </div>
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <p class="caption max-w-[34ch]">We only use these details to reply to you.</p>
+            <button class="btn btn-primary" type="submit">Send message <!-- @icon arrow-right:bold --></button>
+          </div>
+          <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- @include closing -->
